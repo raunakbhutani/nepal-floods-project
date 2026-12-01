@@ -97,12 +97,8 @@ export default function AppShell({
                 Geospatial Intelligence Dashboard
               </h2>
             </div>
-            <div className="flex flex-wrap items-center gap-3">
+            <div className="flex items-center">
               <ThemeToggle />
-              <span className="flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/[0.07] px-3 py-2 text-[10px] text-emerald-300">
-                <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                LOCAL WORKSPACE
-              </span>
             </div>
           </header>
           <nav aria-label="Main navigation" className="flex flex-wrap gap-2 border-b border-white/[0.07] px-4 py-3 lg:hidden">
